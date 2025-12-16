@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NFT Collection Smart Contract
 
 This project implements an **ERC-721 NFT collection** with full functionality for minting, transferring, approvals, and token metadata. It includes a **comprehensive test suite** and can be run in a **Docker container** for reproducible results.
@@ -34,3 +35,6 @@ nft-collection/
 
 ```bash
 cd C:\Users\sk582\nft-collection
+=======
+# nft-collection
+>>>>>>> ffade599d40adebd4c29d45c989e9d299a8183d7
